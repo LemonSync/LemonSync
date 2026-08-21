@@ -37,7 +37,7 @@
 *Klik badge untuk mengunjungi tautan:*
 
   <a href="https://lemon-card-two.vercel.app/api/github-card"><img src="https://img.shields.io/badge/Lemon%20Card-000000?style=for-the-badge"></a>
-  <a href="https://github.com/LemonSync/Pak_Ustad"><img src="https://img.shields.io/badge/Lemon%20Ustad-008000?style=for-the-badge"></a>
+  <a href="https://lemon-ustad.vercel.app"><img src="https://img.shields.io/badge/Lemon%20Ustad-008000?style=for-the-badge"></a>
   <a href="https://lemon-write-nine.vercel.app"><img src="https://img.shields.io/badge/Lemon%20Write-800080?style=for-the-badge"></a>
   <a href="https://eres.my.id"><img src="https://img.shields.io/badge/Portofolio-7B2CBF?style=for-the-badge"></a>
   <a href="https://github.com/LemonSync/Email_Sender"><img src="https://img.shields.io/badge/Lemon%20Email-FFD700?style=for-the-badge"></a>
