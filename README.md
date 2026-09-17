@@ -15,7 +15,8 @@
   # Eres Fran Setia Simbolon  
   *17 thn | Batak Toba | Kristen Protestan*<br>
   Saya adalah **FullStack Developer** tapi lebih dominan di <ins>Backend</ins>, Saya menghargai *Proses*, 
-  Saya pelajar yang suka <ins>ngoding</ins>, kadang *iseng nyoba hal-hal random*, dan lagi belajar pelan-pelan buat **ngembangin *skill* di <ins>dunia teknologi</ins>**.
+  Saya pelajar yang suka <ins>ngoding</ins>, kadang *iseng nyoba hal-hal random*, dan lagi belajar pelan-pelan buat **ngembangin *skill* di <ins>dunia teknologi</ins>**.<br>
+  Sekolah di **SMKN 9 MEDAN** jurusan RPL. Memiliki pengalaman PKL di <ins>TELKOM REGIONAL 1 SUMATERA</ins>, Mengikuti LKS, dan perlombaan CP.
 
   ---
 
